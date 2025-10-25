@@ -1,0 +1,21 @@
+# Build outputs
+dist
+.vite
+out
+build
+
+# Dependencies
+node_modules
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# IDEs
+.vscode
+.idea
+
+# Electron specific
+*.asar

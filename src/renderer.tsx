@@ -18,9 +18,18 @@ function App() {
       <h1>💖 Hello from React with Compiler!</h1>
       <p>Welcome to your Electron + React application with React Compiler enabled.</p>
 
-      <div style={{ marginTop: '20px', padding: '15px', backgroundColor: '#f0f0f0', borderRadius: '8px' }}>
+      <div
+        style={{
+          marginTop: '20px',
+          padding: '15px',
+          backgroundColor: '#f0f0f0',
+          borderRadius: '8px',
+        }}
+      >
         <h2>Counter Example</h2>
-        <p>Current count: <strong>{count}</strong></p>
+        <p>
+          Current count: <strong>{count}</strong>
+        </p>
         <button
           onClick={() => setCount(count + 1)}
           style={{
@@ -30,7 +39,7 @@ function App() {
             backgroundColor: '#007bff',
             color: 'white',
             border: 'none',
-            borderRadius: '4px'
+            borderRadius: '4px',
           }}
         >
           Increment
